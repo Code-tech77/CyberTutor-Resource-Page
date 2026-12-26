@@ -1,161 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CyberTutor - Learn with Us!</title>
-    <link rel="stylesheet" href="./css/cyber.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberTutor resources</title>
+  <meta name="description" content="Free cybersecurity resources from CyberTutor: networking, Linux, threats, cloud and AI, with a searchable library, book list and an assistant that answers beginner questions.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="./img/channels4_profile.jpg">
+  <link rel="stylesheet" href="./css/cybertutor.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <img src="./img/channels4_profile.jpg" width="100px">
-            <div class="logo">CyberTutor</div>
-            <a href="https://www.youtube.com/@CyberTutor24" target="_blank" class="btn">Subscribe Now</a>
-        </nav>
-    </header>
+  <a class="skip" href="#library">Skip to the library</a>
 
-    <main>
-        <section class="hero">
-            <h1>Welcome to CyberTutor Resource Page</h1>
-            <p>Welcome, to my youtube channel of Which I have created This Youtube channel <br> to share my current knowledge in cyber and document my journey <br> within this field 👨‍💻</p>
-            <a href="https://www.youtube.com/@CyberTutor24" target="_blank" class="btn hero-btn">Visit Our Channel</a>
-        </section>
+  <header class="bar">
+    <a class="brand" href="#top">
+      <img src="./img/channels4_profile.jpg" width="40" height="40" alt="">
+      <span>CyberTutor</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#network">Topics</a>
+      <a href="#library">Library</a>
+      <a href="#books">Books</a>
+      <a href="#template">Template</a>
+      <a href="#news">News</a>
+      <a href="https://mypersonalwebsite-lac.vercel.app/">Portfolio</a>
+    </nav>
+    <a class="btn" href="https://www.youtube.com/@CyberTutor24" target="_blank" rel="noopener">Subscribe</a>
+  </header>
 
-        <section class="features">
-            <h2>Cybersecurity Content To Learn 📝</h2>
+  <canvas id="scene" aria-hidden="true"></canvas>
 
-            
-
-            <div class="feature-grid">
-                <div class="feature">
-                    <a href="network.html"><h3>Network Fundamentals 🛜</h3></a>
-                    <a href=""></a><img src="./img/10th cover.png" width="300px">
-                    <p>Step-by-step coding guides for beginners and experts alike.</p>
-
-                    <a href="network.html" target="_blank" class="btn cyber-news2-btn">Learn More 😮</a>
-
-                </div>
-                <div class="feature">
-                    <a href="linux.html"><h3>Linux For Cybersecurity 🐧</h3></a>
-                    <img src="./img/24 cover video.png" width="300px">
-                    <p>Stay updated on the latest trends and tools in tech.</p>
-
-                    <a href="linux.html" target="_blank" class="btn cyber-news2-btn">Learn More 😮</a>
-
-                </div>
-                <div class="feature">
-                    <a href="threats.html"><h3>Cyber Threats ☣️</h3></a>
-                    <img src="./img/Network topology (2).png" width="300px">
-                    <p>Learn through real-world examples and projects.</p>
-
-
-                    <a href="threats.html" class="btn cyber-news2-btn">Learn More 😮</a>
-
-                </div>
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-pin">
+        <div class="hero-copy">
+          <h1>Learn<br>cybersecurity<br>with me</h1>
+          <p>I'm Mohammed. CyberTutor is where I share what I know about security and document my journey through the field.</p>
+          <form class="ask" id="heroAsk">
+            <label for="heroQ">Ask CyberTutor AI</label>
+            <div>
+              <input id="heroQ" type="text" placeholder="What is phishing?" autocomplete="off" maxlength="200">
+              <button type="submit">Ask</button>
             </div>
-
-            
-            <br>
-
-            <!-- ew section added 30/04/2025 -->
-
-            <div class="feature-grid">
-                <div class="feature">
-                    <a href="cloud.html"><h3>Cloud Systems ☁️</h3></a>
-                    <a href=""></a><img src="./img/1*AftAkNxEixUQwVLHEtcpng-2768333408.png" width="300px">
-                    <p>Have simple guidance toward the world of technology such as (AWS - Azure - GCP) and many more cloud concepts.</p>
-                    
-
-        <!-- add link to external html pages-->
-                    
-
-                    <a href="cloud.html" target="_blank" class="btn cyber-news2-btn">Explore the Cloud </a>
-
-
-                    <!--ai/llm section -->
-                
-                </div>
-                <div class="feature">
-                    <a href="LLM.html"><h3>Ai/LLM Resources</h3></a>
-                    <img src="./img/ai:llm.jpg" width="300px">
-                    <p>Discover how Ai works behind the scene 🤖 </p>
-
-                    <a href="LLM.html" target="_blank" class="btn cyber-news2-btn">Explore GenAI</a>
-                
-            
-            
-        </section>
-
-        <!-- Book Recommendations Slider Section -->
-        <section class="book-slider">
-            <h2>📚 Recommended Cybersecurity Books</h2>
-            <div class="slider-container">
-                <div class="slider">
-                    <!-- Original Slides -->
-                    <div class="slide">
-                        <img src="./img/ç.jpg" alt="Blue Team Handbook">
-                        <h3>Blue Team Handbook</h3>
-                        <p>Incident Response Edition</p>
-                        <a href="https://www.amazon.com/Blue-Team-Handbook-Response-Edition/dp/1500734756" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                    <div class="slide">
-                        <img src="./img/2book.jpg" alt="Practical Malware Analysis">
-                        <h3>Practical Malware Analysis</h3>
-                        <p>Michael Sikorski</p>
-                        <a href="https://www.amazon.com/Practical-Malware-Analysis-Hands-Dissecting/dp/1593272901" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                    <div class="slide">
-                        <img src="./img/3book.jpg" alt="The Art of Deception">
-                        <h3>Hacks, Leaks, and Revelations</h3>
-                        <p>Micah Lee</p>
-                        <a href="https://www.amazon.co.uk/gp/product/1718503121/ref=ox_sc_saved_image_1?smid=A3P5ROKL5A1OLE&psc=1" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                    <div class="slide">
-                        <img src="./img/4book.jpg" alt="Network Security">
-                        <h3>Black Hat Python, 2nd Edition</h3>
-                        <p> Justin Seitz</p>
-                        <a href="https://www.amazon.co.uk/gp/product/1718501129/ref=ox_sc_saved_image_3?smid=A1443KZQX4BWYN&psc=1" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                    <div class="slide">
-                        <img src="./img/5book.jpg" alt="Cyber War">
-                        <h3>Hacking: The Art of Exploitation <br> 2nd Edition</h3>
-                        <p>Jon Erickson</p>
-                        <a href="https://www.amazon.co.uk/gp/product/1593271441/ref=ox_sc_saved_image_7?smid=A39HE7Z77CDYTH&psc=1" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                    <!-- Duplicated Slides for Seamless Loop -->
-                    <div class="slide">
-                        <img src="./img/6books.jpg" alt="Blue Team Handbook">
-                        <h3>The Practice of Network Security Monitoring</h3>
-                        <p>Richard Bejtlich</p>
-                        <a href="https://www.amazon.co.uk/gp/product/1593275099/ref=ox_sc_saved_image_2?smid=A3P5ROKL5A1OLE&psc=1" target="_blank" class="btn book-btn">View Book</a>
-                    </div>
-                   
-                </div>
-            </div>
-        </section>
-
-        <!-- Cybersecurity News Section -->
-        <section class="cyber-news">
-            <h2>Stay Updated with Cybersecurity News</h2>
-            <p>Get the latest insights and updates on cybersecurity directly from our experts.</p>
-            <a href="https://mohammedzuoriki.substack.com/" target="_blank" class="btn cyber-news-btn">Visit Cybersecurity News</a>
-            
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 CyberTutor. All rights reserved.</p>
-        
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/mohammed-zuoriki-856133250/" target="_blank" class="social-icon">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="https://github.com/Code-tech77?tab=overview&from=2025-05-01&to=2025-05-05" target="_blank" class="social-icon">
-                <i class="fab fa-github"></i>
-            </a>
+          </form>
+          <p class="hero-links"><a href="#library">Browse the library</a> <a href="https://www.youtube.com/@CyberTutor24" target="_blank" rel="noopener">Watch on YouTube</a></p>
         </div>
-    </footer>
-    <script src="./js/slider.js"></script>
+      </div>
+    </section>
+
+    <!-- The five topics. Links under "Start with" are filled in by js/cybertutor.js -->
+    <section class="topic" id="network" data-topic="Network" data-start="Network Fundamentals (NetworkChuck)|Cisco Packet Tracer|Wireshark" data-page="network.html">
+      <div>
+        <h2>Network</h2>
+        <p>Every attack crosses a network. Learn the seven OSI layers, how packets move between them, and how to watch the traffic yourself.</p>
+      </div>
+    </section>
+    <section class="topic" id="linux" data-topic="Linux" data-start="Linux Journey|OverTheWire|Bash" data-page="linux.html">
+      <div>
+        <h2>Linux</h2>
+        <p>Most servers and most security tools run on it. Get comfortable at the command line, then move on to scripting and hardening.</p>
+      </div>
+    </section>
+    <section class="topic" id="threats" data-topic="Threats" data-start="Ransomware|Phishing|SQL Injection" data-page="threats.html">
+      <div>
+        <h2>Threats</h2>
+        <p>Malware, phishing, injection and denial of service: how each one works, what it's after, and how to stop it.</p>
+      </div>
+    </section>
+    <section class="topic" id="cloud" data-topic="Cloud" data-start="AWS Cloud Practitioner|Azure Fundamentals|Microsoft Learn" data-page="cloud.html">
+      <div>
+        <h2>Cloud</h2>
+        <p>AWS, Azure and Google Cloud side by side: compute, storage, databases, and the security services that protect them.</p>
+      </div>
+    </section>
+    <section class="topic" id="ai" data-topic="AI" data-start="OWASP LLM Top 10|Hugging Face|DeepLearning.AI" data-page="LLM.html">
+      <div>
+        <h2>AI</h2>
+        <p>What happens inside a large language model, how to build with one, and the new ways they can be attacked.</p>
+      </div>
+    </section>
+
+    <section class="library" id="library">
+      <div class="wrap">
+        <h2>The library</h2>
+        <p class="lede">Every link from all five topics in one place. Search it, or narrow it down.</p>
+        <div class="find">
+          <label class="vh" for="q">Search resources</label>
+          <input id="q" type="search" placeholder="Search tools, courses, certifications" autocomplete="off">
+          <div class="chips" id="topicChips" role="group" aria-label="Topic"></div>
+          <div class="chips small" id="kindChips" role="group" aria-label="Type"></div>
+        </div>
+        <p class="count" id="count" role="status"></p>
+        <ul class="rows" id="rows"></ul>
+        <button class="btn dark" id="more" type="button">Show all</button>
+      </div>
+    </section>
+
+    <section class="books" id="books">
+      <div class="wrap">
+        <h2>On my shelf</h2>
+        <p class="lede">Six books I recommend if you want to go deeper.</p>
+      </div>
+      <ul class="shelf" id="shelf" tabindex="0" aria-label="Recommended books"></ul>
+    </section>
+
+    <section class="template" id="template">
+      <div class="wrap">
+        <div class="template-copy">
+          <h2>CyberTutor Premium Notion Template</h2>
+          <p>Your second cyber brain. Keep your courses, notes, to-do list, reminders and goals in one Notion dashboard, in dark or light mode.</p>
+          <a class="btn dark" href="https://ko-fi.com/s/608b429e84" target="_blank" rel="noopener">Get the template on Ko-fi</a>
+        </div>
+        <div class="deck-wrap">
+          <div class="deck" id="deck">
+            <img src="./img/template/home-page.png" width="780" height="439" data-name="Home page" alt="Template home page in Notion, with a to-do list, course gallery, reminders, goals and progress bars">
+            <img src="./img/template/note-page.png" width="780" height="441" data-name="Note page" alt="A note page for the Cyber Threats Series, with status, video link and notes for each video">
+            <img src="./img/template/dark-and-light.png" width="780" height="441" data-name="Dark and light" alt="The template side by side in Notion's dark mode and light mode">
+          </div>
+          <div class="chips" id="deckChips" role="group" aria-label="Choose a template image"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="news">
+      <div class="wrap">
+        <h2 id="newsTitle">Cyber News</h2>
+        <div>
+          <p>My newsletter on what's happening in cybersecurity, free on Substack.</p>
+          <a class="btn dark" href="https://mohammedzuoriki.substack.com/" target="_blank" rel="noopener">Read Cyber News</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CyberTutor. All rights reserved.</p>
+    <nav aria-label="Social">
+      <a href="https://www.youtube.com/@CyberTutor24" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/mohammed-zuoriki-856133250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Code-tech77" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </footer>
+
+  <!-- CyberTutor AI -->
+  <button class="bot-open" id="botOpen" type="button" aria-expanded="false" aria-controls="bot">
+    <svg class="bot-face" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><g class="eye"><path d="M32 17a9 9 0 0 1 5 16.500L40.500 47h-17L27 33.500A9 9 0 0 1 32 17z"/></g></svg>
+    <span>Ask CyberTutor AI</span>
+  </button>
+  <section class="bot" id="bot" role="dialog" aria-label="CyberTutor AI" hidden>
+    <header>
+      <svg class="bot-face" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><g class="eye"><path d="M32 17a9 9 0 0 1 5 16.500L40.500 47h-17L27 33.500A9 9 0 0 1 32 17z"/></g></svg>
+      <h2>CyberTutor AI</h2>
+      <button type="button" id="botClear">Clear</button>
+      <button type="button" id="botClose">Close</button>
+    </header>
+    <div class="log" id="log" role="log" aria-live="polite" tabindex="0"></div>
+    <div class="chips small" id="botChips"></div>
+    <form id="botForm">
+      <label class="vh" for="botQ">Your question</label>
+      <input id="botQ" type="text" placeholder="Ask a security question" autocomplete="off" maxlength="200">
+      <button type="submit">Ask</button>
+    </form>
+  </section>
+
+  <script src="./js/cybertutor-resources.js"></script>
+  <script src="./js/cybertutor-answers.js"></script>
+  <script src="./js/cybertutor-scene.js"></script>
+  <script src="./js/cybertutor.js"></script>
 </body>
 </html>
